@@ -1,17 +1,17 @@
 {
   "name": "Princess Parking Assistant",
-  "version": "2.1.0-beta.1",
+  "version": "2.1.0-beta.2",
   "channel": "beta",
   "builds": [
     {
       "chipFamily": "ESP8266",
       "ota": {
-        "md5": "d526c8c3636a5a3ca6d5daa312fea321",
-        "path": "ppa-2.1.0-beta.1.bin"
+        "md5": "ae8f068f37417db98922f86dc8d4b66c",
+        "path": "ppa-2.1.0-beta.2.bin"
       },
       "parts": [
         {
-          "path": "ppa-2.1.0-beta.1.bin",
+          "path": "ppa-2.1.0-beta.2.bin",
           "offset": 0
         }
       ]
